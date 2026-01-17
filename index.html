@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jer's Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="container navbar">
+      <div class="brand">
+        <div class="logo">
+            <img src="assets\CV image.png" alt="Logo Jer's Portfolio" class="logo-img">
+          </div>
+        <div>
+          <div style="font-size:14px;font-weight:800;">Jer's Portofolio</div>
+          <div style="font-size:12px;color:var(--muted);">www.Jer'sPorto.com</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu">Menu</button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="profile.html">My Profile</a>
+          <a href="#achievement">Achievement</a>
+          <a href="#message">Message Us</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-box">
+        <h1>Hi <span id="greetingName">Name</span>, Welcome To Jer's Portofolio</h1>
+        <p>Jeremiah Gerard — Backend / Full Stack Developer (In Progress)</p>
+
+        <div class="banner hero-banner" aria-label="Banner">
+          <div class="hero-banner__content">
+            <div class="hero-banner__title">Building Web Apps</div>
+            <div class="hero-banner__desc">
+              Backend • API • Database • Clean Code
+            </div>
+            <div class="hero-banner__chips">
+              <span class="chip">MySQL</span>
+              <span class="chip">REST API</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">GitHub</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- FACILITATION -->
+    <section class="section" id="facilitation">
+      <div class="container">
+        <h2>Our Facilitation</h2>
+
+        <div class="cards">
+          <div class="card">
+            <div class="circle" aria-hidden="true">
+              <img src="assets\backend-icon.jpg" alt="" class="circle-icon">
+            </div>            
+            <div><strong>Backend Development</strong></div>
+            <small>API, auth, CRUD, database</small>
+          </div>
+
+          <div class="card">
+            <div class="circle" aria-hidden="true">
+              <img src="assets\frontend.jpg" alt="" class="circle-icon">
+            </div>
+            <div><strong>Frontend Web</strong></div>
+            <small>UI responsive, slicing, interaksi JS</small>
+          </div>
+
+          <div class="card">
+            <div class="circle" aria-hidden="true">
+              <img src="assets\DB.jpg" alt="" class="circle-icon">
+            </div>   
+            <div><strong>Database Management</strong></div>
+            <small>MySQL • Relational Design • Query Optimization</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENT (placeholder section biar link navbar nyambung) -->
+    <section class="section" id="achievement">
+      <div class="container">
+        <h2>Achievement</h2>
+    
+        <div class="card" style="text-align:left;">
+          <div class="table-wrap">
+            <table class="ach-table">
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Year</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>01</td>
+                  <td>Sertifikat Belajar Dasar Pemrograman Web</td>
+                  <td>Certificate</td>
+                  <td>2024</td>
+                  <td>HTML, CSS, JavaScript (Responsive + DOM)</td>
+                </tr>
+                <tr>
+                  <td>02</td>
+                  <td>Mini Project Dashboard Karyawan</td>
+                  <td>Project</td>
+                  <td>2024</td>
+                  <td>CRUD, authentication, testing via Postman</td>
+                </tr>
+                <tr>
+                  <td>03</td>
+                  <td>Web-Based Game Development</td>
+                  <td>Project</td>
+                  <td>2023</td>
+                  <td>Game berbasis web menggunakan HTML, CSS, dan JavaScript (DOM + logic)</td>
+                </tr> 
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    
+    
+
+    <!-- MESSAGE US -->
+    <section class="section" id="message">
+      <div class="container">
+        <h2>Message Us</h2>
+
+        <div class="grid-2">
+          <!-- FORM -->
+          <div class="form-box">
+            <form id="messageForm" novalidate>
+              <div class="field">
+                <label for="nama">Nama</label>
+                <input id="nama" type="text" placeholder="Nama" autocomplete="name" />
+                <div class="error" id="errNama"></div>
+              </div>
+
+              <div class="field">
+                <label for="tanggalLahir">Tanggal Lahir</label>
+                <input id="tanggalLahir" type="date" />
+                <div class="error" id="errTanggal"></div>
+              </div>
+
+              <div class="field">
+                <label>Jenis Kelamin</label>
+                <div class="radio-row">
+                  <label>
+                    <input type="radio" name="jenisKelamin" value="Laki-Laki" />
+                    Laki-Laki
+                  </label>
+                  <label>
+                    <input type="radio" name="jenisKelamin" value="Perempuan" />
+                    Perempuan
+                  </label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" placeholder="Pesan"></textarea>
+                <div class="error" id="errPesan"></div>
+              </div>
+
+              <button type="submit">Submit</button>
+            </form>
+          </div>
+
+          <!-- RESULT -->
+          <div class="result-box" aria-live="polite">
+            <pre id="resultPre">Current time: <span id="currentTime">-</span>
+
+Nama: -
+Tanggal Lahir: -
+Jenis Kelamin: -
+Pesan: -</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div class="container">Created By Renou</div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

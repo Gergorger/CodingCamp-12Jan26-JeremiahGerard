@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile - Jeremiah Gerard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="container navbar">
+      <div class="brand">
+        <div class="logo">
+            <img src="assets\CV image.png" alt="Logo Jer's Portfolio" class="logo-img">
+          </div>
+        <div>
+          <div style="font-size:14px;font-weight:800;">Jer's Portofolio</div>
+          <div style="font-size:12px;color:var(--muted);">www.Jer'sPorto.com</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu">Menu</button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="profile.html">My Profile</a>
+          <a href="index.html#achievement">Achievement</a>
+          <a href="index.html#message">Message Us</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-box">
+        <h1>My Profile</h1>
+        <p style="margin-top:6px;color:var(--muted);">
+          Backend Developer • Full Stack (In Progress)
+        </p>
+
+        <!-- Simple & clean profile card -->
+        <div style="margin-top:16px;border:1px solid var(--border);border-radius:var(--radius);padding:18px;background:linear-gradient(180deg,#fafafa,#fff);display:flex;gap:14px;align-items:center;">
+          <div style="width:54px;height:54px;border-radius:14px;border:1px solid var(--border);display:grid;place-items:center;font-weight:800;letter-spacing:.5px;background:var(--bg);">
+            JG
+          </div>
+
+          <div style="flex:1;">
+            <div style="font-size:18px;font-weight:800;">Jeremiah Gerard</div>
+            <div style="margin-top:2px;color:var(--muted);font-size:13px;">
+              Mahasiswa Teknik Informatika — Semester 5 (IBI Kwik Kian Gie)
+            </div>
+
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:12px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;background:var(--bg);">Backend & API</span>
+              <span style="font-size:12px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;background:var(--bg);">Project-based</span>
+              <span style="font-size:12px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;background:var(--bg);">Career Ready</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Skills & Tools</h2>
+
+        <div class="cards">
+          <!-- Backend -->
+          <div class="card" style="text-align:left;">
+            <h3 style="margin:0 0 8px;">Backend</h3>
+            <p style="margin:0;color:var(--muted);">
+              REST API, Authentication, CRUD, Database Design
+            </p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Node.js</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Express</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">MySQL</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Postman</span>
+              <!-- kalau kamu pakai PHP, tinggal aktifkan -->
+              <!-- <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">PHP</span> -->
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="card" style="text-align:left;">
+            <h3 style="margin:0 0 8px;">Frontend</h3>
+            <p style="margin:0;color:var(--muted);">
+              Responsive UI, Layouting, DOM Manipulation
+            </p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">HTML</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">CSS</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Mobile -->
+          <div class="card" style="text-align:left;">
+            <h3 style="margin:0 0 8px;">Mobile</h3>
+            <p style="margin:0;color:var(--muted);">
+              Membuat UI aplikasi dan consume API
+            </p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Flutter</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Dart</span>
+            </div>
+          </div>
+
+          <!-- Workflow -->
+          <div class="card" style="text-align:left; grid-column: 1 / -1;">
+            <h3 style="margin:0 0 8px;">Workflow</h3>
+            <p style="margin:0;color:var(--muted);">
+              Version control & deployment untuk project kecil
+            </p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">Git</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">GitHub</span>
+              <span style="border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:12px;">GitHub Pages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="container">
+        <h2>About Me</h2>
+
+        <div class="card" style="text-align:left;">
+          <p style="margin-top:0;">
+            Halo! Saya <strong>Jeremiah Gerard</strong>, mahasiswa Teknik Informatika semester 5 di
+            <strong>Universitas IBI Kwik Kian Gie</strong>. Saya tertarik pada bagaimana sebuah aplikasi bisa berjalan
+            <strong>cepat, rapi, dan aman</strong>—terutama dari sisi backend.
+          </p>
+
+          <p style="margin:0;color:var(--muted);">
+            Saat ini saya fokus memperkuat skill sebagai <strong>Backend Developer</strong> dan juga mengembangkan kemampuan
+            <strong>Full Stack</strong> agar memahami alur aplikasi dari ujung ke ujung.
+            Website ini menjadi tempat saya mendokumentasikan progres belajar dan proyek yang saya bangun.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISION & MISSION -->
+    <section class="section">
+      <div class="container">
+        <h2>Vision & Mission</h2>
+
+        <div class="grid-2">
+          <div class="card" style="text-align:left;">
+            <h3 style="margin:0 0 8px;">Vision</h3>
+            <p style="margin:0;color:var(--muted);">
+              Menjadi developer yang mampu membangun aplikasi web yang <strong>cepat, aman, dan scalable</strong>,
+              serta siap berkontribusi sebagai <strong>Backend Developer</strong> maupun <strong>Full Stack Developer</strong>.
+            </p>
+          </div>
+
+          <div class="card" style="text-align:left;">
+            <h3 style="margin:0 0 8px;">Mission</h3>
+            <ul style="margin:0;padding-left:18px;color:var(--muted);">
+              <li>Konsisten belajar dan latihan backend & full stack.</li>
+              <li>Membangun proyek nyata sebagai portofolio.</li>
+              <li>Terus eksplor teknologi yang relevan dengan industri.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div class="container">Created by Jeremiah Gerard</div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
